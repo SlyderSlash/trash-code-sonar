@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+trash.db
+uploads/
+coverage.xml
+.coverage
+.pytest_cache/
+.scannerwork/
+zap-report.*

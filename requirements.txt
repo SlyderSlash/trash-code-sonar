@@ -1,0 +1,5 @@
+# Versions anciennes volontairement (dependances vulnerables pour Dependabot / pip-audit)
+Flask==2.2.5
+Werkzeug==2.2.3
+requests==2.25.0
+PyYAML>=5.4
